@@ -3,7 +3,7 @@
 Currently studying cybedefense at Ensibs, France. <br>
 I have a particular interest in cybersecurity and more specifically cyberdefense.
 
-Take a look to my personal [website](https://eliasgauthier.fr).
+Take a look to my personal [website](https://grabuge.me).
 
 <div align="right">
   <a href="https://skillicons.dev">
